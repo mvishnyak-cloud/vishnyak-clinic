@@ -69,7 +69,7 @@ header{position:sticky;top:0;z-index:9;background:#fff;color:var(--ink);box-shad
 .story canvas,.rail{display:none}
 .on .story{height:380vh;padding:0}.on .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}.on .story canvas{-webkit-mask-image:linear-gradient(transparent,#000 8%);mask-image:linear-gradient(transparent,#000 8%);display:block;position:absolute;left:40%;top:70px;width:60%;height:calc(100% - 70px - 7vh)}
 .on .story h2{position:absolute;left:var(--g);top:calc(76px + 5vh);margin:0;font-size:clamp(20px,1.9vw,32px);letter-spacing:-.03em;z-index:2}
-.on .story li{position:absolute;left:var(--g);bottom:15vh;width:min(38vw,620px);opacity:0;transform:translateY(28px);transition:opacity .35s,transform .5s cubic-bezier(.2,.8,.2,1);z-index:2}.on .story li.act1{opacity:1;transform:none}.on .story li.gone{transform:translateY(-28px)}
+.on .story li{position:absolute;left:var(--g);bottom:15vh;width:min(38vw,620px);opacity:0;transform:translateY(28px);transition:opacity .14s,transform .2s;z-index:2}.on .story li.act1{opacity:1;transform:none;transition:opacity .3s .15s,transform .45s .15s cubic-bezier(.2,.8,.2,1)}.on .story li.gone{transform:translateY(-28px)}
 .on .rail{display:block;position:absolute;left:var(--g);right:var(--g);bottom:6vh;height:4px;border-radius:4px;background:#ffffff4d;z-index:2}.rail i{display:block;height:100%;border-radius:4px;background:#fff;transform-origin:0 50%;transform:scaleX(0)}
 #d3,#snap{position:absolute;inset:0;width:100%;height:100%;display:none}#snap[src]{display:block}.h3d #d3{display:block}.h3d .smile{display:none}
 /* клиника */
